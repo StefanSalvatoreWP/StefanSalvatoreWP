@@ -48,7 +48,32 @@ Welcome to my GitHub profile! I am a passionate **Mobile & Web Developer, React 
 
 ### Top Projects
 
-Feel free to explore my latest projects and live demos!
+Feel free to explore my latest projects and live demos, organized by category!
+
+#### 🤖 AI & Mobile Applications
+
+<div align="center">
+  <table bordercolor="#30363d">
+    <tr>
+      <td width="50%" valign="top" align="center">
+        <a href="https://aiflashcardyunaedition.netlify.app/"><img src="./yuna-logo.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="AI Flashcard Yuna Edition"/></a>
+        <br/><br/><b><a href="https://aiflashcardyunaedition.netlify.app/">AI Flashcard Yuna Edition</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-AI%20%26%20EdTech-7C3AED?style=flat-square" alt="AI & EdTech"/>
+        <p>Multimodal AI flashcard platform turning PDFs &amp; slides into SM-2 study decks with real-time 1v1 chapter duels.</p>
+        <a href="https://aiflashcardyunaedition.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
+      </td>
+      <td width="50%" valign="top" align="center">
+        <a href="https://lifeph.netlify.app/"><img src="./lifeph.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="LifePH"/></a>
+        <br/><br/><b><a href="https://lifeph.netlify.app/">LifePH</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-Mobile%20Game-FF6D00?style=flat-square" alt="Mobile Game"/>
+        <p>A mobile application project built with Kotlin.</p>
+        <a href="https://lifeph.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+#### 🌐 Web Platforms & Analytics
 
 <div align="center">
   <table bordercolor="#30363d">
@@ -56,56 +81,71 @@ Feel free to explore my latest projects and live demos!
       <td width="50%" valign="top" align="center">
         <a href="https://newsurelifetest-slcprogram.surelifenetworkglobal.co/"><img src="./Surelife.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="SureLife Network"/></a>
         <br/><br/><b><a href="https://newsurelifetest-slcprogram.surelifenetworkglobal.co/">SureLife Network Global</a></b>
-        <p>Comprehensive SLC program management & networking platform.</p>
+        <br/><img src="https://img.shields.io/badge/Category-Enterprise%20Web-0288D1?style=flat-square" alt="Enterprise Web"/>
+        <p>Comprehensive SLC program management &amp; networking platform.</p>
         <a href="https://newsurelifetest-slcprogram.surelifenetworkglobal.co/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
       </td>
       <td width="50%" valign="top" align="center">
         <a href="https://kazfinance.netlify.app/"><img src="./KazFinance.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="KazFinance"/></a>
         <br/><br/><b><a href="https://kazfinance.netlify.app/">KazFinance</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-FinTech%20Web%20App-00BFA5?style=flat-square" alt="FinTech Web App"/>
         <p>Modern personal finance tracker and smart budgeting platform.</p>
         <a href="https://kazfinance.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
       </td>
     </tr>
     <tr>
-      <td width="50%" valign="top" align="center">
-        <a href="https://lifeph.netlify.app/"><img src="./lifeph.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="LifePH"/></a>
-        <br/><br/><b><a href="https://lifeph.netlify.app/">LifePH</a></b>
-        <p>A mobile application project built with Kotlin.</p>
-        <a href="https://lifeph.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
-      </td>
-      <td width="50%" valign="top" align="center">
-        <a href="https://kazboost.netlify.app/"><img src="./kazboost.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="Kazboost"/></a>
-        <br/><br/><b><a href="https://kazboost.netlify.app/">Kazboost</a></b>
-        <p>A high-efficiency performance boost utility.</p>
-        <a href="https://kazboost.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
+      <td colspan="2" valign="top" align="center">
+        <a href="https://github.com/StefanSalvatoreWP/Smartmonitoring"><img src="https://img.shields.io/badge/Repo-Smartmonitoring-blue?style=for-the-badge&logo=github" alt="Smartmonitoring" height="100" style="border-radius:12px; margin-top:20px;"/></a>
+        <br/><br/><b><a href="https://github.com/StefanSalvatoreWP/Smartmonitoring">Smartmonitoring</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-Analytics%20%26%20Monitoring-3B82F6?style=flat-square" alt="Analytics & Monitoring"/>
+        <p>Capstone JavaScript project for real-time monitoring and analytics.</p>
+        <a href="https://github.com/StefanSalvatoreWP/Smartmonitoring"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
       </td>
     </tr>
+  </table>
+</div>
+
+#### 🛠️ Developer Tools, DevOps & Databases
+
+<div align="center">
+  <table bordercolor="#30363d">
     <tr>
-      <td width="50%" valign="top" align="center">
-        <a href="https://reversecurseengineering.netlify.app/"><img src="./RCE.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="RCE"/></a>
-        <br/><br/><b><a href="https://reversecurseengineering.netlify.app/">Reverse Curse Engineering</a></b>
-        <p>Deep dive into Ghidra and software reverse engineering manipulation.</p>
-        <a href="https://reversecurseengineering.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
-      </td>
       <td width="50%" valign="top" align="center">
         <a href="https://novadeploy.netlify.app/"><img src="./novadeploy.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="NovaDeploy"/></a>
         <br/><br/><b><a href="https://novadeploy.netlify.app/">NovaDeploy</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-DevOps%20%26%20Cloud-6366F1?style=flat-square" alt="DevOps & Cloud"/>
         <p>Automated cloud tooling for modern software deployment.</p>
         <a href="https://novadeploy.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
       </td>
-    </tr>
-    <tr>
       <td width="50%" valign="top" align="center">
         <a href="https://omniforgesql.netlify.app/"><img src="./omniforge.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="OmniForge"/></a>
         <br/><br/><b><a href="https://omniforgesql.netlify.app/">OmniForge</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-Database%20%26%20SQL-0EA5E9?style=flat-square" alt="Database & SQL"/>
         <p>SQL database management systems and query architecture.</p>
         <a href="https://omniforgesql.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
       </td>
+    </tr>
+  </table>
+</div>
+
+#### ⚙️ System Utilities & Reverse Engineering
+
+<div align="center">
+  <table bordercolor="#30363d">
+    <tr>
       <td width="50%" valign="top" align="center">
-        <a href="https://github.com/StefanSalvatoreWP/Smartmonitoring"><img src="https://img.shields.io/badge/Repo-Smartmonitoring-blue?style=for-the-badge&logo=github" alt="Smartmonitoring" height="100" style="border-radius:12px; margin-top:20px;"/></a>
-        <br/><br/><b><a href="https://github.com/StefanSalvatoreWP/Smartmonitoring">Smartmonitoring</a></b>
-        <p>Capstone JavaScript project for real-time monitoring and analytics.</p>
-        <a href="https://github.com/StefanSalvatoreWP/Smartmonitoring"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+        <a href="https://kazboost.netlify.app/"><img src="./kazboost.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="Kazboost"/></a>
+        <br/><br/><b><a href="https://kazboost.netlify.app/">Kazboost</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-System%20Utility-E11D48?style=flat-square" alt="System Utility"/>
+        <p>A high-efficiency performance boost utility.</p>
+        <a href="https://kazboost.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
+      </td>
+      <td width="50%" valign="top" align="center">
+        <a href="https://reversecurseengineering.netlify.app/"><img src="./RCE.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="RCE"/></a>
+        <br/><br/><b><a href="https://reversecurseengineering.netlify.app/">Reverse Curse Engineering</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-Reverse%20Engineering-9333EA?style=flat-square" alt="Reverse Engineering"/>
+        <p>Deep dive into Ghidra and software reverse engineering manipulation.</p>
+        <a href="https://reversecurseengineering.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
       </td>
     </tr>
   </table>
