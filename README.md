@@ -56,14 +56,25 @@ Feel free to explore my latest projects and live demos, organized by category!
   <table bordercolor="#30363d">
     <tr>
       <td width="50%" valign="top" align="center">
+        <a href="https://alarmultrayunaedition.netlify.app/"><img src="./alarm-ultra-yuna-logo.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="Alarm Ultra Yuna Edition"/></a>
+        <br/><br/><b><a href="https://alarmultrayunaedition.netlify.app/">Alarm Ultra Yuna Edition</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-Mobile%20App%20%26%20CV-8B5CF6?style=flat-square" alt="Mobile App & CV"/>
+        <p>Flagship Doze-proof Android alarm app featuring offline CameraX Photo Match verification, OLED screensaver &amp; phone sleep automation.</p>
+        <a href="https://alarmultrayunaedition.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
+        &nbsp;
+        <a href="https://github.com/StefanSalvatoreWP/Alarm-Ultra-Yuna-Edition"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+      </td>
+      <td width="50%" valign="top" align="center">
         <a href="https://aiflashcardyunaedition.netlify.app/"><img src="./yuna-logo.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="AI Flashcard Yuna Edition"/></a>
         <br/><br/><b><a href="https://aiflashcardyunaedition.netlify.app/">AI Flashcard Yuna Edition</a></b>
         <br/><img src="https://img.shields.io/badge/Category-AI%20%26%20EdTech-7C3AED?style=flat-square" alt="AI & EdTech"/>
         <p>Multimodal AI flashcard platform turning PDFs &amp; slides into SM-2 study decks with real-time 1v1 chapter duels.</p>
         <a href="https://aiflashcardyunaedition.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
       </td>
-      <td width="50%" valign="top" align="center">
-        <a href="https://lifeph.netlify.app/"><img src="./lifeph.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="LifePH"/></a>
+    </tr>
+    <tr>
+      <td colspan="2" valign="top" align="center">
+        <a href="https://lifeph.netlify.app/"><img src="./lifeph.png" width="50%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="LifePH"/></a>
         <br/><br/><b><a href="https://lifeph.netlify.app/">LifePH</a></b>
         <br/><img src="https://img.shields.io/badge/Category-Mobile%20Game-FF6D00?style=flat-square" alt="Mobile Game"/>
         <p>A mobile application project built with Kotlin.</p>
