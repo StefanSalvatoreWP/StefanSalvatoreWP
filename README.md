@@ -160,14 +160,23 @@ Feel free to explore my latest projects and live demos, organized by category!
       </td>
     </tr>
     <tr>
-      <td colspan="2" valign="top" align="center">
-        <a href="https://universalproemulator.netlify.app/"><img src="./universal-pro-optimizer.png" width="240" style="border-radius:16px; box-shadow: 0px 4px 12px rgba(0,0,0,0.6);" alt="Universal Emulator Pro Optimizer"/></a>
+      <td width="50%" valign="top" align="center">
+        <a href="https://universalproemulator.netlify.app/"><img src="./universal-pro-optimizer.png" width="190" style="border-radius:16px; box-shadow: 0px 4px 12px rgba(0,0,0,0.6);" alt="Universal Emulator Pro Optimizer"/></a>
         <br/><br/><b><a href="https://universalproemulator.netlify.app/">Universal Emulator Pro Optimizer (OC &amp; Non-OC)</a></b>
-        <br/><img src="https://img.shields.io/badge/Category-Gaming%20%26%20System%20Optimizer-00E676?style=flat-square" alt="Gaming &amp; System Optimizer"/>
+        <br/><img src="https://img.shields.io/badge/Category-PC%20Emulator%20Optimizer-00E676?style=flat-square" alt="PC Emulator Optimizer"/>
         <p>Hardware-adaptive Windows GPU &amp; CPU optimizer for <b>LDPlayer 9/14</b> and <b>BlueStacks 5</b> (NVIDIA / AMD / Intel) with OC &amp; Non-OC editions, PresentMon ETW telemetry, and RSA-2048 Python keygen licensing.</p>
         <a href="https://universalproemulator.netlify.app/"><img src="https://img.shields.io/badge/Live%20Website-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Website"/></a>
         &nbsp;
         <a href="https://github.com/StefanSalvatoreWP/Bluestack-Accelarator"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+      </td>
+      <td width="50%" valign="top" align="center">
+        <a href="https://universalmobilepro.netlify.app/"><img src="./universal-mobile-pro.png" width="190" style="border-radius:16px; box-shadow: 0px 4px 12px rgba(217,43,67,0.45);" alt="Universal Mobile Pro Booster"/></a>
+        <br/><br/><b><a href="https://universalmobilepro.netlify.app/">Universal Mobile Pro (No-Root Android Booster)</a></b>
+        <br/><img src="https://img.shields.io/badge/Category-Android%20Game%20Booster-D92B43?style=flat-square" alt="Android Game Booster"/>
+        <p>Onyx-Crimson Kotlin + Jetpack Compose + <b>Shizuku</b> optimizer featuring OpenGL ES GPU probing (Adreno/Mali/Xclipse/PowerVR), <code>GameManager</code> 120Hz &amp; downscale presets, ART <code>speed</code> AOT compile, and collapsible SurfaceFlinger FPS HUD.</p>
+        <a href="https://universalmobilepro.netlify.app/"><img src="https://img.shields.io/badge/Live%20Website-D92B43?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Website"/></a>
+        &nbsp;
+        <a href="https://github.com/StefanSalvatoreWP/Bluestack-Accelarator/tree/main/Universal-Mobile-Optimizer"><img src="https://img.shields.io/badge/Android%20Source-181717?style=for-the-badge&logo=android&logoColor=white" alt="Android Source"/></a>
       </td>
     </tr>
   </table>
