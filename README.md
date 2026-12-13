@@ -92,13 +92,13 @@ Feel free to explore my latest projects and live demos, organized by category!
         <a href="https://lifeph.netlify.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo"/></a>
       </td>
       <td width="50%" valign="top" align="center">
-        <a href="https://kazmobilelauncher.netlify.app/"><img src="./kazstore-logo.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="Kaz Store"/></a>
-        <br/><br/><b><a href="https://kazmobilelauncher.netlify.app/">Kaz Store</a></b>
+        <a href="https://github.com/StefanSalvatoreWP/KazStore"><img src="./kazstore-logo.png" width="100%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="Kaz Store"/></a>
+        <br/><br/><a href="https://github.com/StefanSalvatoreWP/KazStore"><b>Kaz Store</b></a>
         <br/><img src="https://img.shields.io/badge/Category-Android%20App%20Store-2563EB?style=flat-square" alt="Android App Store"/>
         <p>Unified native Kotlin &amp; Jetpack Compose Android app store featuring all 12 curated apps, direct in-app APK installs, SHA-256 verification &amp; live GitHub README sync.</p>
-        <a href="https://kazmobilelauncher.netlify.app/"><img src="https://img.shields.io/badge/Live%20Website-00C853?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Website"/></a>
-        &nbsp;
         <a href="https://github.com/StefanSalvatoreWP/KazStore/raw/main/KazStore-v1.0.0.apk"><img src="https://img.shields.io/badge/Download%20APK-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/></a>
+        &nbsp;
+        <a href="https://github.com/StefanSalvatoreWP/KazStore"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
       </td>
     </tr>
   </table>
