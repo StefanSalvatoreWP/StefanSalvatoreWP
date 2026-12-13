@@ -56,7 +56,7 @@ Feel free to explore my latest projects and live demos, organized by category!
   <table bordercolor="#30363d">
     <tr>
       <td colspan="2" valign="top" align="center">
-        <a href="https://kazmobilelauncher.netlify.app/"><img src="./kazlauncher-logo.svg" width="140" style="border-radius:24px; box-shadow: 0px 4px 12px rgba(99,102,241,0.45);" alt="Kaz Launcher"/></a>
+        <a href="https://kazmobilelauncher.netlify.app/"><img src="./kazlauncher-logo.svg" width="50%" style="border-radius:12px; box-shadow: 0px 4px 10px rgba(0,0,0,0.5);" alt="Kaz Launcher"/></a>
         <br/><br/><b><a href="https://kazmobilelauncher.netlify.app/">Kaz Launcher</a></b>
         <br/><img src="https://img.shields.io/badge/Category-Android%20Launcher-6366F1?style=flat-square" alt="Android Launcher"/>
         <p>Minimalist native Kotlin &amp; Jetpack Compose Android home launcher featuring an organic S-curved frosted glass sidebar, top-pinned favorites, double-tap screen sleep, and GPU-cached flowing wave wallpapers.</p>
