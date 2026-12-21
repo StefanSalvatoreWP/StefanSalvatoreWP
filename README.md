@@ -1,26 +1,53 @@
+<!-- SEASONAL:HERO:START -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Hi%20there,%20I%27m%20StefanWP!&fontSize=46&animation=fadeIn&fontAlignY=38&desc=Mobile%20and%20Web%20Developer%20-%20React%20Native%20Specialist&descAlignY=55&descAlign=50&fontColor=ffffff" alt="Header" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Hi there, I'm StefanWP! - Doomsday Celebration" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&height=45&lines=React+Native+%26+Mobile+Developer;React.js+%26+Frontend+Engineer;Cross-Platform+App+Specialist;Game+Dev+%26+3D+Artist" alt="Typing SVG" />
+  <img src="./assets/status-strip.svg" alt="Active Seasonal Event &amp; Next Transition" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Coding Bot" style="border-radius: 12px; margin: 15px 0;" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00FF6A&center=true&vCenter=true&width=580&height=46&lines=React%20Native%20%26%20Mobile%20Developer;React.js%20%26%20Frontend%20Engineer;Cross-Platform%20App%20Specialist;Game%20Dev%20%26%203D%20Artist" alt="Typing SVG" />
 </div>
+
+<div align="center">
+  <img src="./assets/edge-rail-top.svg" alt="" width="62%" />
+</div>
+
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Coding Bot" />
+</div>
+
+<div align="center">
+  <img src="./assets/edge-rail-bottom.svg" alt="" width="62%" />
+</div>
+<!-- SEASONAL:HERO:END -->
 
 <br/>
 
+<!-- SEASONAL:BADGES:START -->
 <div align="center">
   <a href="https://github.com/StefanSalvatoreWP">
-    <img src="https://img.shields.io/github/followers/StefanSalvatoreWP?label=Followers&style=for-the-badge&color=282a36&logo=github" alt="Followers">
+    <img src="https://img.shields.io/github/followers/StefanSalvatoreWP?label=Followers&style=for-the-badge&color=07140D&labelColor=00FF6A&logo=github&logoColor=07140D" alt="Followers" />
   </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Theme-Doomsday-00FF6A?style=for-the-badge&labelColor=07140D" alt="Active Seasonal Theme" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Next%20Switch-Christmas%20%28Dec%2024%29-FF2E4C?style=for-the-badge&labelColor=07140D" alt="Next Theme Switch" />
 </div>
+<!-- SEASONAL:BADGES:END -->
 
----
+<br/>
+<div align="center">
+  <img src="./assets/edge-divider.svg" alt="" width="100%" />
+</div>
+<br/>
 
-### About Me
+<a id="about-me"></a>
+<div align="center">
+  <img src="./assets/section-about.svg" alt="About Me" width="100%" />
+</div>
 
 Welcome to my GitHub profile! I am a passionate **Mobile & Web Developer, React Native Specialist & 3D Artist** focused on building high-performance mobile applications, modern web platforms, and interactive experiences. 
 
@@ -29,9 +56,16 @@ Welcome to my GitHub profile! I am a passionate **Mobile & Web Developer, React 
 - Ask me about **React Native, React.js, Mobile Development, JavaScript, Game Dev, and Frontend UI**
 - **Fun fact**: *"If something is going to end doesn't mean you can't enjoy it to the fullest"*
 
----
+<br/>
+<div align="center">
+  <img src="./assets/edge-divider.svg" alt="" width="100%" />
+</div>
+<br/>
 
-### Tech Stack
+<a id="tech-stack"></a>
+<div align="center">
+  <img src="./assets/section-stack.svg" alt="Tech Stack" width="100%" />
+</div>
 
 <div align="center">
   
@@ -44,9 +78,20 @@ Welcome to my GitHub profile! I am a passionate **Mobile & Web Developer, React 
 
 </div>
 
----
+<br/>
+<div align="center">
+  <img src="./assets/edge-divider.svg" alt="" width="100%" />
+</div>
+<br/>
 
-### Top Projects
+<a id="top-projects"></a>
+<div align="center">
+  <img src="./assets/section-projects.svg" alt="Top Projects" width="100%" />
+</div>
+
+<div align="center">
+  <img src="./assets/edge-rail-top.svg" alt="" width="100%" />
+</div>
 
 Feel free to explore my latest projects and live demos, organized by category!
 
@@ -204,24 +249,39 @@ Feel free to explore my latest projects and live demos, organized by category!
   </table>
 </div>
 
----
-
-### GitHub Activity & Stats
-
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=StefanSalvatoreWP&theme=tokyonight" alt="StefanWP's GitHub Stats" />
+  <img src="./assets/edge-rail-bottom.svg" alt="" width="100%" />
+</div>
+
+<br/>
+<div align="center">
+  <img src="./assets/edge-divider.svg" alt="" width="100%" />
+</div>
+<br/>
+
+<a id="github-activity--stats"></a>
+<div align="center">
+  <img src="./assets/section-stats.svg" alt="GitHub Activity &amp; Stats" width="100%" />
+</div>
+
+<!-- SEASONAL:STATS:START -->
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=StefanSalvatoreWP&theme=merko" alt="StefanWP's GitHub Stats" />
   &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=StefanSalvatoreWP&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=StefanSalvatoreWP&theme=merko" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=StefanSalvatoreWP&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=StefanSalvatoreWP&hide_border=false&background=040A06&border=00FF6A&stroke=10B981&ring=00FF6A&fire=FACC15&currStreakNum=F0FDF4&sideNums=F0FDF4&currStreakLabel=00FF6A&sideLabels=86EFAC&dates=86EFAC&border_radius=12" alt="GitHub Streak" />
 </div>
+<!-- SEASONAL:STATS:END -->
 
----
+<br/>
 
+<!-- SEASONAL:FOOTER:START -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
+  <img src="./assets/footer-banner.svg" alt="StefanWP - Doomsday Celebration Footer" width="100%" />
 </div>
+<!-- SEASONAL:FOOTER:END -->

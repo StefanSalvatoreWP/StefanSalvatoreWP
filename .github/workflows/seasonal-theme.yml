@@ -1,0 +1,74 @@
+name: Seasonal Lightning README Theme
+
+on:
+  schedule:
+    # 16:05 UTC = 00:05 Asia/Manila (PHT, UTC+8) every day
+    - cron: "5 16 * * *"
+  workflow_dispatch:
+    inputs:
+      event_id:
+        description: "Optional event id override (e.g. doomsday, christmas, new_year)"
+        required: false
+        type: string
+      date_override:
+        description: "Optional YYYY-MM-DD date override"
+        required: false
+        type: string
+  push:
+    branches:
+      - main
+    paths:
+      - "config/seasonal_events.json"
+      - "scripts/seasonal_core.py"
+      - "scripts/svg_builder.py"
+      - "scripts/update_theme.py"
+      - ".github/workflows/seasonal-theme.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seasonal-readme-theme
+  cancel-in-progress: false
+
+jobs:
+  update-theme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate seasonal lightning SVGs and update README
+        env:
+          INPUT_EVENT_ID: ${{ github.event.inputs.event_id }}
+          INPUT_DATE_OVERRIDE: ${{ github.event.inputs.date_override }}
+        run: |
+          python - <<'PY'
+          import os, subprocess, sys
+          cmd = [sys.executable, "scripts/update_theme.py"]
+          event_id = os.environ.get("INPUT_EVENT_ID", "").strip()
+          date_override = os.environ.get("INPUT_DATE_OVERRIDE", "").strip()
+          if event_id:
+              cmd += ["--event", event_id]
+          if date_override:
+              cmd += ["--date", date_override]
+          subprocess.check_call(cmd)
+          PY
+
+      - name: Commit and push changes if updated
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- README.md assets/; then
+            echo "No seasonal theme changes detected."
+            exit 0
+          fi
+          git add README.md assets/
+          git commit -m "chore(theme): sync seasonal lightning README theme"
+          git push
