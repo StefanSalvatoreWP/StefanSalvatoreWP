@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" role="img" aria-label="STEFANWP  ·  ENGINEERED WITH LIGHTNING  ·  DOOMSDAY EDITION">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" role="img" aria-label="STEFANWP  ·  ENGINEERED WITH LIGHTNING  ·  CHRISTMAS MODE">
   <defs>
     <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#040A06"/>
-      <stop offset="50%" stop-color="#0A1C12"/>
-      <stop offset="100%" stop-color="#040A06"/>
+      <stop offset="0%" stop-color="#070C0E"/>
+      <stop offset="50%" stop-color="#1A0A12"/>
+      <stop offset="100%" stop-color="#070C0E"/>
     </linearGradient>
     <linearGradient id="ftWave" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00FF6A"/>
-      <stop offset="50%" stop-color="#FACC15"/>
-      <stop offset="100%" stop-color="#10B981"/>
+      <stop offset="0%" stop-color="#FF2E4C"/>
+      <stop offset="50%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#FDE047"/>
     </linearGradient>
     <filter id="fGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceGraphic" stdDeviation="2.6" result="blur1"/><feGaussianBlur in="SourceGraphic" stdDeviation="5.7" result="blur2"/><feMerge><feMergeNode in="blur2"/><feMergeNode in="blur1"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
@@ -24,15 +24,15 @@
       24% { opacity: 0.88; }
       38% { opacity: 0.22; }
     }
-    .crest-run { stroke-dasharray: 260 980; animation: crestRun 4.20s linear infinite; }
-    .ft-bolt { animation: boltF 2.40s linear infinite; }
+    .crest-run { stroke-dasharray: 260 980; animation: crestRun 5.20s linear infinite; }
+    .ft-bolt { animation: boltF 3.40s linear infinite; }
   </style>
-  <path d="M 8 52 Q 210 10 420 48 T 840 44 T 1192 38 L 1192 106 Q 1192 118 1180 118 L 20 118 Q 8 118 8 106 Z" fill="url(#ftBg)" stroke="#00FF6A" stroke-opacity="0.28" stroke-width="1.2"/>
+  <path d="M 8 52 Q 210 10 420 48 T 840 44 T 1192 38 L 1192 106 Q 1192 118 1180 118 L 20 118 Q 8 118 8 106 Z" fill="url(#ftBg)" stroke="#FF2E4C" stroke-opacity="0.28" stroke-width="1.2"/>
   <path d="M 8 52 Q 210 10 420 48 T 840 44 T 1192 38" fill="none" stroke="url(#ftWave)" stroke-width="2.6" filter="url(#fGlow)"/>
-  <path d="M 8 52 Q 210 10 420 48 T 840 44 T 1192 38" fill="none" stroke="#F0FDF4" stroke-width="2.2" filter="url(#fGlow)" class="crest-run"/>
-  <path d="M 96 106 L 130 78 L 118 68 L 154 44" fill="none" stroke="#00FF6A" stroke-width="1.8" filter="url(#fGlow)" class="ft-bolt"/>
-  <path d="M 1104 106 L 1068 76 L 1082 66 L 1044 42" fill="none" stroke="#FACC15" stroke-width="1.8" filter="url(#fGlow)" class="ft-bolt" style="animation-delay:0.9s"/>
-  <text x="600" y="84" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.2" fill="#86EFAC">STEFANWP  ·  ENGINEERED WITH LIGHTNING  ·  DOOMSDAY EDITION</text>
-  <rect x="220" y="103" width="760" height="1.6" rx="0.8" fill="#00FF6A" fill-opacity="0.35"/>
-  <line x1="220" y1="104" x2="980" y2="104" stroke="#F0FDF4" stroke-width="2.0" stroke-linecap="round" class="crest-run"/>
+  <path d="M 8 52 Q 210 10 420 48 T 840 44 T 1192 38" fill="none" stroke="#FFFBEB" stroke-width="2.2" filter="url(#fGlow)" class="crest-run"/>
+  <path d="M 96 106 L 130 78 L 118 68 L 154 44" fill="none" stroke="#FF2E4C" stroke-width="1.8" filter="url(#fGlow)" class="ft-bolt"/>
+  <path d="M 1104 106 L 1068 76 L 1082 66 L 1044 42" fill="none" stroke="#22C55E" stroke-width="1.8" filter="url(#fGlow)" class="ft-bolt" style="animation-delay:0.9s"/>
+  <text x="600" y="84" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.2" fill="#FDE68A">STEFANWP  ·  ENGINEERED WITH LIGHTNING  ·  CHRISTMAS MODE</text>
+  <rect x="220" y="103" width="760" height="1.6" rx="0.8" fill="#FF2E4C" fill-opacity="0.35"/>
+  <line x1="220" y1="104" x2="980" y2="104" stroke="#FFFBEB" stroke-width="2.0" stroke-linecap="round" class="crest-run"/>
 </svg>

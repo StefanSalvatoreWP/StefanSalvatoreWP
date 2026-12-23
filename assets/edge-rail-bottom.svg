@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="16" viewBox="0 0 1200 16" role="img" aria-label="Animated Lightning Edge Rail">
   <defs>
     <linearGradient id="railTrack" gradientUnits="userSpaceOnUse" x1="20" y1="8" x2="1180" y2="8">
-      <stop offset="0%" stop-color="#00FF6A" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#00FF6A" stop-opacity="0.62"/>
-      <stop offset="50%" stop-color="#10B981" stop-opacity="0.95"/>
-      <stop offset="80%" stop-color="#FACC15" stop-opacity="0.62"/>
-      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF2E4C" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#FF2E4C" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#FDE047" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#22C55E" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="railBolt" gradientUnits="userSpaceOnUse" x1="20" y1="8" x2="1180" y2="8">
-      <stop offset="0%" stop-color="#00FF6A" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#00FF6A"/>
-      <stop offset="50%" stop-color="#F0FDF4"/>
-      <stop offset="55%" stop-color="#FACC15"/>
-      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF2E4C" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#FF2E4C"/>
+      <stop offset="50%" stop-color="#FFFBEB"/>
+      <stop offset="55%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
     </linearGradient>
     <filter id="rGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceGraphic" stdDeviation="1.8" result="blur1"/><feGaussianBlur in="SourceGraphic" stdDeviation="4.0" result="blur2"/><feMerge><feMergeNode in="blur2"/><feMergeNode in="blur1"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
@@ -21,10 +21,10 @@
       from { stroke-dashoffset: 0; }
       to { stroke-dashoffset: 1200; }
     }
-    .rail-run { stroke-dasharray: 240 960; animation: railRun 3.36s linear infinite; }
+    .rail-run { stroke-dasharray: 240 960; animation: railRun 4.16s linear infinite; }
   </style>
   <rect x="20" y="7" width="1160" height="2" rx="1" fill="url(#railTrack)"/>
-  <line x1="20" y1="8" x2="1180" y2="8" stroke="#F0FDF4" stroke-width="2.6" stroke-linecap="round" class="rail-run"/>
-  <circle cx="24" cy="8" r="2.8" fill="#00FF6A" filter="url(#rGlow)"/>
-  <circle cx="1176" cy="8" r="2.8" fill="#FACC15" filter="url(#rGlow)"/>
+  <line x1="20" y1="8" x2="1180" y2="8" stroke="#FFFBEB" stroke-width="2.6" stroke-linecap="round" class="rail-run"/>
+  <circle cx="24" cy="8" r="2.8" fill="#FF2E4C" filter="url(#rGlow)"/>
+  <circle cx="1176" cy="8" r="2.8" fill="#22C55E" filter="url(#rGlow)"/>
 </svg>

@@ -1,6 +1,6 @@
 <!-- SEASONAL:HERO:START -->
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Hi there, I'm StefanWP! - Doomsday Celebration" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Hi there, I'm StefanWP! - Christmas Wonderland" width="100%" />
 </div>
 
 <div align="center">
@@ -8,7 +8,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00FF6A&center=true&vCenter=true&width=580&height=46&lines=React%20Native%20%26%20Mobile%20Developer;React.js%20%26%20Frontend%20Engineer;Cross-Platform%20App%20Specialist;Game%20Dev%20%26%203D%20Artist" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FF2E4C&center=true&vCenter=true&width=580&height=46&lines=React%20Native%20%26%20Mobile%20Developer;React.js%20%26%20Frontend%20Engineer;Cross-Platform%20App%20Specialist;Game%20Dev%20%26%203D%20Artist" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -29,12 +29,12 @@
 <!-- SEASONAL:BADGES:START -->
 <div align="center">
   <a href="https://github.com/StefanSalvatoreWP">
-    <img src="https://img.shields.io/github/followers/StefanSalvatoreWP?label=Followers&style=for-the-badge&color=07140D&labelColor=00FF6A&logo=github&logoColor=07140D" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/StefanSalvatoreWP?label=Followers&style=for-the-badge&color=0D1517&labelColor=FF2E4C&logo=github&logoColor=0D1517" alt="Followers" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Theme-Doomsday-00FF6A?style=for-the-badge&labelColor=07140D" alt="Active Seasonal Theme" />
+  <img src="https://img.shields.io/badge/Theme-Christmas-FF2E4C?style=for-the-badge&labelColor=0D1517" alt="Active Seasonal Theme" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Next%20Switch-Christmas%20%28Dec%2024%29-FF2E4C?style=for-the-badge&labelColor=07140D" alt="Next Theme Switch" />
+  <img src="https://img.shields.io/badge/Next%20Switch-New%20Year%20%28Dec%2030%29-FFD700?style=for-the-badge&labelColor=0D1517" alt="Next Theme Switch" />
 </div>
 <!-- SEASONAL:BADGES:END -->
 
@@ -266,15 +266,15 @@ Feel free to explore my latest projects and live demos, organized by category!
 
 <!-- SEASONAL:STATS:START -->
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=StefanSalvatoreWP&theme=merko" alt="StefanWP's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=StefanSalvatoreWP&theme=dracula" alt="StefanWP's GitHub Stats" />
   &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=StefanSalvatoreWP&theme=merko" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=StefanSalvatoreWP&theme=dracula" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=StefanSalvatoreWP&hide_border=false&background=040A06&border=00FF6A&stroke=10B981&ring=00FF6A&fire=FACC15&currStreakNum=F0FDF4&sideNums=F0FDF4&currStreakLabel=00FF6A&sideLabels=86EFAC&dates=86EFAC&border_radius=12" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=StefanSalvatoreWP&hide_border=false&background=070C0E&border=FF2E4C&stroke=FDE047&ring=FF2E4C&fire=22C55E&currStreakNum=FFFBEB&sideNums=F8FAFC&currStreakLabel=FF2E4C&sideLabels=FDE68A&dates=FDE68A&border_radius=12" alt="GitHub Streak" />
 </div>
 <!-- SEASONAL:STATS:END -->
 
@@ -282,6 +282,6 @@ Feel free to explore my latest projects and live demos, organized by category!
 
 <!-- SEASONAL:FOOTER:START -->
 <div align="center">
-  <img src="./assets/footer-banner.svg" alt="StefanWP - Doomsday Celebration Footer" width="100%" />
+  <img src="./assets/footer-banner.svg" alt="StefanWP - Christmas Wonderland Footer" width="100%" />
 </div>
 <!-- SEASONAL:FOOTER:END -->

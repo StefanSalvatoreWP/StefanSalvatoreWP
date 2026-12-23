@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Seasonal Status: ACTIVE  ·  DOOMSDAY CELEBRATION (Dec 18 – Dec 23) | NEXT: CHRISTMAS  ·  Dec 24 (in 1d)">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Seasonal Status: ACTIVE  ·  CHRISTMAS WONDERLAND (Dec 24 – Dec 29) | NEXT: NEW YEAR  ·  Dec 30 (in 6d)">
   <defs>
     <linearGradient id="stripBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#040A06"/>
-      <stop offset="50%" stop-color="#07140D"/>
-      <stop offset="100%" stop-color="#040A06"/>
+      <stop offset="0%" stop-color="#070C0E"/>
+      <stop offset="50%" stop-color="#0D1517"/>
+      <stop offset="100%" stop-color="#070C0E"/>
     </linearGradient>
     <linearGradient id="stripBeam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00FF6A" stop-opacity="0"/>
-      <stop offset="40%" stop-color="#00FF6A"/>
-      <stop offset="55%" stop-color="#F0FDF4"/>
-      <stop offset="85%" stop-color="#FF2E4C"/>
-      <stop offset="100%" stop-color="#FF2E4C" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF2E4C" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FF2E4C"/>
+      <stop offset="55%" stop-color="#FFFBEB"/>
+      <stop offset="85%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="0"/>
     </linearGradient>
     <filter id="sGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceGraphic" stdDeviation="2.0" result="blur1"/><feGaussianBlur in="SourceGraphic" stdDeviation="4.4" result="blur2"/><feMerge><feMergeNode in="blur2"/><feMergeNode in="blur1"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
@@ -19,15 +19,15 @@
       from { stroke-dashoffset: 0; }
       to { stroke-dashoffset: -2480; }
     }
-    .strip-edge { stroke-dasharray: 280 960; animation: stripRun 4.20s linear infinite; }
+    .strip-edge { stroke-dasharray: 280 960; animation: stripRun 5.20s linear infinite; }
   </style>
-  <rect x="8" y="8" width="1184" height="54" rx="12" fill="url(#stripBg)" stroke="#00FF6A" stroke-opacity="0.32" stroke-width="1.2"/>
+  <rect x="8" y="8" width="1184" height="54" rx="12" fill="url(#stripBg)" stroke="#FF2E4C" stroke-opacity="0.32" stroke-width="1.2"/>
   <rect x="8" y="8" width="1184" height="54" rx="12" fill="none" stroke="url(#stripBeam)" stroke-width="2.4" filter="url(#sGlow)" class="strip-edge"/>
-  <circle cx="34" cy="35" r="5" fill="#00FF6A" filter="url(#sGlow)"/>
-  <text x="52" y="39.5" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.0" fill="#F0FDF4">ACTIVE  ·  DOOMSDAY CELEBRATION (Dec 18 – Dec 23)</text>
-  <rect x="556" y="27" width="16" height="16" rx="4" fill="#00FF6A" stroke="#F0FDF4" stroke-opacity="0.45" stroke-width="0.9"/><rect x="580" y="27" width="16" height="16" rx="4" fill="#FACC15" stroke="#F0FDF4" stroke-opacity="0.45" stroke-width="0.9"/><rect x="604" y="27" width="16" height="16" rx="4" fill="#10B981" stroke="#F0FDF4" stroke-opacity="0.45" stroke-width="0.9"/><rect x="628" y="27" width="16" height="16" rx="4" fill="#84CC16" stroke="#F0FDF4" stroke-opacity="0.45" stroke-width="0.9"/>
-  <line x1="680" y1="22" x2="680" y2="48" stroke="#00FF6A" stroke-opacity="0.28" stroke-width="1"/>
-  <circle cx="712" cy="35" r="4.5" fill="#FF2E4C" opacity="0.92"/>
-  <text x="728" y="39.5" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="0.9" fill="#FF2E4C">NEXT: CHRISTMAS  ·  Dec 24 (in 1d)</text>
-  <text x="1168" y="39.5" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#86EFAC" opacity="0.85">AUTO 00:05 PHT</text>
+  <circle cx="34" cy="35" r="5" fill="#FF2E4C" filter="url(#sGlow)"/>
+  <text x="52" y="39.5" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.0" fill="#F8FAFC">ACTIVE  ·  CHRISTMAS WONDERLAND (Dec 24 – Dec 29)</text>
+  <rect x="556" y="27" width="16" height="16" rx="4" fill="#FF2E4C" stroke="#FFFBEB" stroke-opacity="0.45" stroke-width="0.9"/><rect x="580" y="27" width="16" height="16" rx="4" fill="#22C55E" stroke="#FFFBEB" stroke-opacity="0.45" stroke-width="0.9"/><rect x="604" y="27" width="16" height="16" rx="4" fill="#FDE047" stroke="#FFFBEB" stroke-opacity="0.45" stroke-width="0.9"/><rect x="628" y="27" width="16" height="16" rx="4" fill="#10B981" stroke="#FFFBEB" stroke-opacity="0.45" stroke-width="0.9"/>
+  <line x1="680" y1="22" x2="680" y2="48" stroke="#FF2E4C" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="712" cy="35" r="4.5" fill="#FFD700" opacity="0.92"/>
+  <text x="728" y="39.5" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="0.9" fill="#FFD700">NEXT: NEW YEAR  ·  Dec 30 (in 6d)</text>
+  <text x="1168" y="39.5" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#FDE68A" opacity="0.85">AUTO 00:05 PHT</text>
 </svg>
